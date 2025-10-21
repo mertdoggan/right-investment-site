@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#eef2ff"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient></defs>
+  <rect width="800" height="450" fill="url(#g)"/>
+  <g fill="#0e4af0">
+    <rect x="120" y="220" width="60" height="180" rx="8"/>
+    <rect x="220" y="180" width="60" height="220" rx="8"/>
+    <rect x="320" y="140" width="60" height="260" rx="8"/>
+    <rect x="420" y="110" width="60" height="290" rx="8"/>
+  </g>
+  <text x="40" y="60" fill="#0a0f1f" font-size="28" font-family="Inter" font-weight="700">Büyüme Trendleri</text>
+</svg>
